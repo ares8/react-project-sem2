@@ -1,0 +1,10 @@
+.content {
+  flex-grow: 1;
+  background-color: #d1ecf1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  flex-direction: column;
+  gap: 1em;
+}
